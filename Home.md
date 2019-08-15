@@ -7,7 +7,7 @@ ________________________________________________________________________________
 ## Commands
 - Here you can see the whole list of all commands which are available
 
-See all Commands
+[all Commands](https://github.com/phans11/System/wiki/Commands)
 _______________________________________________________________________________________________________________________
 ## Permissions
 - Here you can see the whole permissions to use all of the features 'System' have.
@@ -15,8 +15,7 @@ ________________________________________________________________________________
 See all Commands
 _______________________________________________________________________________________________________________________
 ## API
-- ItemBuilder - v.1.7
-- ItemBuilder - v.2.1 
-- Tokens - under development
+- SystemAPI 
+- Tokens
 ***
 
