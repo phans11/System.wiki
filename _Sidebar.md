@@ -5,6 +5,7 @@
   * [APIs](https://github.com/phans11/System/wiki/APIs)
     * [SystemAPI](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
     * [ConfigAPI](https://github.com/phans11/System/wiki/ConfigAPI)
+  * [AddOns](https://github.com/phans11/System/wiki)
   * [Versions](https://github.com/phans11/System/wiki)
     * [stable-build](https://github.com/phans11/System/wiki)
     * [dev-build](https://github.com/phans11/System/wiki)
