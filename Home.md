@@ -16,6 +16,6 @@ See all Commands
 _______________________________________________________________________________________________________________________
 ## API
 - SystemAPI 
-- Tokens
+- ConfigAPI(https://github.com/phans11/System/wiki/api)
 ***
 
