@@ -1,1 +1,1 @@
-Stable-version of System
+You can access all stable-versions of 'System' here: https://www.spigotmc.org/resources/system-overhaul-update.36457/
