@@ -16,7 +16,7 @@ ________________________________________________________________________________
 _______________________________________________________________________________________________________________________
 ## API
 - [SystemAPI](https://github.com/phans11/System/wiki/SystemAPI)
-- [SettingsAPI](https://github.com/phans11/System/wiki/APIs)
+- [SettingsAPI](https://github.com/phans11/System/wiki/SettingsAPI)
 - [ConfigAPI](https://github.com/phans11/System/wiki/ConfigAPI)
 
 [See all APIs](https://github.com/phans11/System/wiki/APIs)
