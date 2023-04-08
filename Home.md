@@ -1,4 +1,4 @@
-# System - The best way to manage your server easily
+# System - The best way to manage your server easily!
 
 Welcome to the official Wiki of 'System'. System is a free Minecraft plugin to manage your server easily without using many plugins.
 
